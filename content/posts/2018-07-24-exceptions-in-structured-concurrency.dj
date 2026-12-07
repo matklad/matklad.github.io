@@ -166,7 +166,7 @@ with ThreadPoolExecutor() as executor:
         future.result()
 ```
 
-The observed behavior was that a singe thread died, but no exception
+The observed behavior was that a single thread died, but no exception
 or stack trace were printed anywhere. This was because the `executor`
 was waiting for all other threads before propagating the
 exception. Although technically the exception was not lost, in
@@ -183,7 +183,7 @@ timely manner, although I wouldn't be surprised if there are some pathological
 cases where exception propagation is delayed.
 
 
-Unfortunately, this solution does't work for native threads, because
+Unfortunately, this solution doesn't work for native threads, because
 there are just no good cancellation points. And I don't know of any
 approach that would work :(
 
