@@ -125,7 +125,7 @@ function Base({ children, src, title, path, description, extra_css }: {
 
 function FooterIcon({ name }: { name: string }) {
   return (
-    <svg>
+    <svg width="1rem" height="1rem">
       <use href={`/assets/icons.svg#${name}`} />
     </svg>
   );
