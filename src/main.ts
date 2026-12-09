@@ -199,6 +199,7 @@ async function build(params: {
     "assets/resilient-parsing/*",
     "assets/2026-02-25-against-query-based-compilers/*",
     "assets/2026-03-19-consensus-board-game/*",
+    "assets/2026-12-30-history-of-human-condition/*",
   ];
   for (const path of paths) {
     await update_path(path);
